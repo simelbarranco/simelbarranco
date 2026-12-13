@@ -1,36 +1,46 @@
-# Hi, I’m Emil 👋🏽
+# Hi, I'm Emil 👋🏽
 
-I’m a data-focused professional gradually transitioning into **Data Engineering** and **tech-oriented Project Management**.  
-My background sits at the intersection of analytics, systems thinking, and real-world experience in SaaS environments. 📚
+I'm a **Data & Analytics Engineering professional** based in the Dominican Republic 🇩🇴, with a background in SaaS, business analysis, software implementation, and technology project delivery.
 
----
-
-## What I’m working toward
-
-I’m intentionally shaping my career around three connected areas:
-
-- **Data Engineering** – building reliable data foundations and pipelines 📊
-- **Project Management (Tech)** – structure, execution, and delivery 👨🏽‍💻
-- **Product & Data Thinking** – using data to support real decisions 📦
-
-Long-term, I want to operate where **data, systems, and execution** meet.
+My professional interests center on **data engineering, analytics architecture, and enterprise data management**, particularly within financial services and business-critical environments.
 
 ---
 
-## A bit more about me
+## Professional Focus
 
-- Based in the Dominican Republic 🇩🇴 
-- Currently working in a remote-first software company 💻
-- Studying **Data Engineering & Organizational Intelligence** 🎓
-
-I’m focused on building strong foundations and progressing intentionally.
+- **Data Engineering** – Data pipelines, integration, architecture, and scalable data foundations.
+- **Analytics Engineering** – Data modeling, transformation, and analytics-ready datasets.
+- **Data & AI Governance** – Data quality, governance frameworks, responsible AI, and enterprise data management.
+- **Business & Technology** – Bridging business requirements, technical solutions, and organizational objectives.
 
 ---
 
-## Let’s connect
+## Background
 
-If you’re learning data engineering, building data systems, or navigating a similar transition, feel free to reach out.
+- 🎓 Data Engineering & Organizational Intelligence.
+- 💻 SaaS and enterprise software environments.
+- 📊 Business Analysis, software implementations, and project delivery.
+- 🏦 Particular interest in financial services, banking data ecosystems, and enterprise analytics.
+- 🇩🇴 Dominican Republic.
 
-- 💼 LinkedIn: [Click Here!](www.linkedin.com/in/emil-pérez-barranco-b2b712303)
+---
 
-Thanks for stopping by.
+## Technologies & Areas of Interest
+
+**Languages:** SQL · Python
+
+**Data & Cloud:** Microsoft Fabric · Azure
+
+**Data Transformation:** dbt · ETL/ELT
+
+**Core Concepts:** Data Warehousing · Data Modeling · Medallion Architecture · Data Quality · Data Governance
+
+---
+
+## Let's Connect
+
+Interested in data engineering, enterprise analytics, financial technology, or the intersection of business and technology? Let's connect.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/emil-pérez-barranco-b2b712303)
+
+Thanks for stopping by!
